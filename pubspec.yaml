@@ -1,0 +1,150 @@
+name: clothstore
+description: "A new Flutter project."
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.7.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  http: ^1.4.0
+  provider: ^6.1.5
+  path_provider: ^2.1.5
+  flutter_bloc: ^9.1.1
+  dio: ^5.8.0+1
+  cached_network_image: ^3.4.1
+  flutter_svg: ^2.2.0
+  flutter_svg_provider: ^1.0.7
+  flutter_rating_bar: ^4.0.1
+  badges: ^3.1.2
+  url_launcher: ^6.3.1
+  firebase_auth: ^5.6.0
+  firebase_messaging: ^15.2.7
+  shared_preferences: ^2.5.3
+  geolocator: ^14.0.1
+  flutter_animate: ^4.5.2
+  sqflite: ^2.4.2
+  file_picker: 10.2.0
+  
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/icons/logo.png"
+
+flutter:
+
+  # The following line ensures that the Material Icons font is
+  # included with your application, so that you can use the icons in
+  # the material Icons class.
+  uses-material-design: true
+
+  assets:
+    - assets/images/grain_texture.png
+    - assets/images/background.png
+    - assets/icons/logo.svg
+    - assets/icons/menu.svg
+    - assets/icons/search.svg
+    - assets/icons/profile.svg
+    - assets/icons/cart.svg
+    - assets/icons/arrow.svg
+    - assets/icons/left_arrow.svg
+    - assets/icons/dollar.svg
+    - assets/icons/logo.png
+    - assets/icons/add.svg
+    - assets/icons/favourite.svg
+
+
+
+  fonts:
+    - family: Beatrice
+      fonts:
+        - asset: assets/fonts/BeatriceDeckTRIAL-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/BeatriceDeckTRIAL-BoldItalic.ttf
+          weight: 700
+          style: italic
+        - asset: assets/fonts/BeatriceDeckTRIAL-Extrabold.ttf
+          weight: 800
+        - asset: assets/fonts/BeatriceDeckTRIAL-ExtraboldItalic.ttf
+          weight: 800
+          style: italic
+        - asset: assets/fonts/BeatriceDeckTRIAL-Light.ttf
+          weight: 300
+        - asset: assets/fonts/BeatriceDeckTRIAL-LightItalic.ttf
+          weight: 300
+          style: italic
+        - asset: assets/fonts/BeatriceDeckTRIAL-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/BeatriceDeckTRIAL-MediumItalic.ttf
+          weight: 500
+          style: italic
+        - asset: assets/fonts/BeatriceDeckTRIAL-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/BeatriceDeckTRIAL-RegularItalic.ttf
+          weight: 400
+          style: italic
+        - asset: assets/fonts/BeatriceDeckTRIAL-Semibold.ttf
+          weight: 600
+        - asset: assets/fonts/BeatriceDeckTRIAL-SemiboldItalic.ttf
+          weight: 600
+          style: italic
+        - asset: assets/fonts/BeatriceDeckTRIAL-Thin.ttf
+          weight: 100
+        - asset: assets/fonts/BeatriceDeckTRIAL-ThinItalic.ttf
+          weight: 100
+          style: italic
+        - asset: assets/fonts/BeatriceDisplayTRIAL-Black.ttf
+          weight: 900
+        - asset: assets/fonts/BeatriceDisplayTRIAL-BlackItalic.ttf
+          weight: 900
+          style: italic
+        - asset: assets/fonts/BeatriceDisplayTRIAL-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/BeatriceDisplayTRIAL-BoldItalic.ttf
+          weight: 700
+          style: italic
+        - asset: assets/fonts/BeatriceDisplayTRIAL-Extrabold.ttf
+          weight: 800
+        - asset: assets/fonts/BeatriceDisplayTRIAL-ExtraboldItalic.ttf
+          weight: 800
+          style: italic
+        - asset: assets/fonts/BeatriceDisplayTRIAL-Light.ttf
+          weight: 300
+        - asset: assets/fonts/BeatriceDisplayTRIAL-LightItalic.ttf
+          weight: 300
+          style: italic
+        - asset: assets/fonts/BeatriceDisplayTRIAL-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/BeatriceDisplayTRIAL-MediumItalic.ttf
+          weight: 500
+          style: italic
+        - asset: assets/fonts/BeatriceDisplayTRIAL-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/BeatriceDisplayTRIAL-RegularItalic.ttf
+          weight: 400
+          style: italic
+        - asset: assets/fonts/BeatriceDisplayTRIAL-Semibold.ttf
+          weight: 600
+        - asset: assets/fonts/BeatriceDisplayTRIAL-SemiboldItalic.ttf
+          weight: 600
+          style: italic
+        - asset: assets/fonts/BeatriceDisplayTRIAL-Thin.ttf
+          weight: 100
+        - asset: assets/fonts/BeatriceDisplayTRIAL-ThinItalic.ttf
+          weight: 100
+          style: italic
+
